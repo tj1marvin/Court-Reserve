@@ -1,0 +1,5 @@
+{
+  "name": "CourtReserve",
+  "description": "Premium basketball court scheduling and rental platform. Book your next game with ease.",
+  "requestFramePermissions": ["geolocation"]
+}
